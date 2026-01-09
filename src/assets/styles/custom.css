@@ -1,0 +1,14 @@
+    .input-label {
+        @apply text-pmd text-grey-700 mb-1 flex md:text-base;
+    }
+
+    .input-control {
+        @apply h-[41px];
+    }
+
+    .invoice-pdf-theme,
+    .invoice-pdf-theme * {
+        color: #111827 !important;
+        /* rgb(17 24 39) */
+        background-color: #ffffff !important;
+    }
